@@ -9,10 +9,13 @@
   <!-- Header: Logo -->
   <header>
     <a href="#" aria-label="Aurora Cohort Home">
-      <span>Logo</span>
-      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M21 19V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
-      </svg>
+      <img
+        src="https://res.cloudinary.com/ds8zdlhmt/image/upload/v1797720199/Planet_jjlynq.png"
+        alt="Aurora Cohort Planet Logo"
+        width="40"
+        height="40"
+      >
+    
     </a>
   </header>
 
@@ -41,10 +44,16 @@
         <strong>density</strong>, we gain insight into how planets form, behave,
         and interact within the solar system.
       </p>
-      <figure role="img" aria-label="Video placeholder explaining how planetary data helps us understand space">
-        <svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M8 5v14l11-7z" />
-        </svg>
+      <figure>
+        <iframe
+          src="https://player.cloudinary.com/embed/?cloud_name=ds8zdlhmt&public_id=310162_xnawat"
+          width="640"
+          height="360"
+          title="How Planetary Data Helps Us Understand Space"
+          allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+        <figcaption>Video explaining how planetary data helps us understand space.</figcaption>
       </figure>
     </section>
 
@@ -56,10 +65,13 @@
         Visual comparisons help highlight how vastly different terrestrial
         planets are from gas giants and ice giants.
       </p>
-      <figure role="img" aria-label="Image placeholder comparing planetary sizes and types">
-        <svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M21 19V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
-        </svg>
+      <figure>
+        <img
+          src="https://res.cloudinary.com/ds8zdlhmt/image/upload/v1797721415/wikiimages-earth-11008_1920_jaq9hl.jpg"
+          alt="View of planet Earth from space"
+          width="640"
+        >
+        <figcaption>Planet Earth viewed from space.</figcaption>
       </figure>
     </section>
 
@@ -286,7 +298,7 @@
     <hr>
 
     <p>
-      &copy;2026 Your Name &nbsp; Design by Amaka &nbsp; All rights reserved
+      &copy;2026 Emmie Aderemi &nbsp; Design by Emmie_Automate &nbsp; All rights reserved
     </p>
 
     <nav aria-label="Legal">
