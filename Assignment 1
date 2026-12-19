@@ -6,37 +6,41 @@
   <title>Aurora Cohort – Solar System</title>
 </head>
 <body>
-  <!-- Header: Logo -->
-  <header>
-    <a href="#" aria-label="Aurora Cohort Home">
+  <!-- Header: Logo Image Only (no text) -->
+  <header class="site-header">
+    <a class="logo-link" href="#" aria-label="Aurora Cohort Home">
       <img
+        class="site-logo"
         src="https://res.cloudinary.com/ds8zdlhmt/image/upload/v1797720199/Planet_jjlynq.png"
         alt="Aurora Cohort Planet Logo"
-        width="40"
-        height="40"
+        width="48"
+        height="48"
       >
-    
     </a>
   </header>
 
+  <hr>
+
   <!-- Main Content -->
-  <main>
-    <!-- Hero Section -->
-    <section aria-labelledby="hero-heading">
+  <main class="main-content">
+    <!-- Section 1: Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-heading">
       <h1 id="hero-heading">Explore Our Solar System Through Data</h1>
       <p>
         Understand the planets not just by name, but by measurable facts.
         From size and mass to gravity and density, this page breaks down the
         solar system in a clear, data-driven way.
       </p>
-      <nav aria-label="Primary actions">
-        <a href="#facts-heading">Explore the data</a>
-        <a href="#questions-heading">Contact us</a>
+      <nav class="hero-actions" aria-label="Primary actions">
+        <a href="#planetary-table">Explore the data</a>
+        <a href="#contact-form">Contact us</a>
       </nav>
     </section>
 
-    <!-- Video Explanation Section -->
-    <section aria-labelledby="space-data-heading">
+    <hr>
+
+    <!-- Section 2: Video Section -->
+    <section class="video-section" aria-labelledby="space-data-heading">
       <h2 id="space-data-heading">How Planetary Data Helps Us Understand Space</h2>
       <p>
         Planetary science goes beyond images. Comparing <strong>mass</strong>,
@@ -44,39 +48,51 @@
         <strong>density</strong>, we gain insight into how planets form, behave,
         and interact within the solar system.
       </p>
-      <figure>
-        <iframe
-          src="https://player.cloudinary.com/embed/?cloud_name=ds8zdlhmt&public_id=310162_xnawat"
+      <figure class="video-figure">
+        <video
           width="640"
           height="360"
-          title="How Planetary Data Helps Us Understand Space"
-          allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
-          allowfullscreen
-        ></iframe>
-        <figcaption>Video explaining how planetary data helps us understand space.</figcaption>
+          autoplay
+          muted
+          loop
+          playsinline
+          controls
+        >
+          <source
+            src="https://res.cloudinary.com/ds8zdlhmt/video/upload/310162_xnawat.mp4"
+            type="video/mp4"
+          >
+        
+        </video>
+        <figcaption>An introductory look at planetary motion and solar system data.</figcaption>
       </figure>
     </section>
 
-    <!-- Image Comparison Section -->
-    <section aria-labelledby="visualizing-heading">
+    <hr>
+
+    <!-- Section 3: Image Comparison Section -->
+    <section class="image-section" aria-labelledby="visualizing-heading">
       <h2 id="visualizing-heading">Visualizing the Differences Between Planets</h2>
       <p>
         Each planet in our solar system has unique physical characteristics.
         Visual comparisons help highlight how vastly different terrestrial
         planets are from gas giants and ice giants.
       </p>
-      <figure>
+      <figure class="image-figure">
         <img
           src="https://res.cloudinary.com/ds8zdlhmt/image/upload/v1797721415/wikiimages-earth-11008_1920_jaq9hl.jpg"
-          alt="View of planet Earth from space"
+          alt="Blue oceans and swirling white clouds of Earth seen from outer space"
           width="640"
+          height="426"
         >
-        <figcaption>Planet Earth viewed from space.</figcaption>
+        <figcaption>Our home planet, Earth, illustrating the unique atmosphere of a terrestrial world.</figcaption>
       </figure>
     </section>
 
-    <!-- Planetary Data Table Section -->
-    <section aria-labelledby="facts-heading">
+    <hr>
+
+    <!-- Section 4: Planetary Data Table Section -->
+    <section id="planetary-table" class="table-section" aria-labelledby="facts-heading">
       <h2 id="facts-heading">Planetary Facts at a Glance</h2>
       <p>
         Below is a comparative table of major planets in our solar system. The data
@@ -84,7 +100,7 @@
         worldwide.
       </p>
 
-      <table border="1">
+      <table class="facts-table" border="1">
         <caption>
           Data about the planets of our solar system (Planetary facts taken from Nasa)
         </caption>
@@ -176,29 +192,33 @@
       </table>
     </section>
 
-    <!-- Contact Form Section -->
-    <section aria-labelledby="questions-heading">
+    <hr>
+
+    <!-- Section 5: Contact Form Section -->
+    <section id="contact-form" class="form-section" aria-labelledby="questions-heading">
       <h2 id="questions-heading">Have Questions About Planetary Science?</h2>
       <p>
         Interested in learning more about space, astronomy, or how planetary data is
         collected and analyzed? Reach out and we'll get back to you.
       </p>
 
-      <form action="#" method="post">
-        <!-- Full Name -->
-        <p>
+      <form class="contact-form" action="#" method="post">
+        <!-- Full Name: 10-20 characters, required -->
+        <p class="form-group">
           <label for="full-name">Full Name<span aria-hidden="true">*</span></label><br>
           <input
             type="text"
             id="full-name"
             name="full_name"
             placeholder="Full name"
+            minlength="10"
+            maxlength="20"
             required
           >
         </p>
 
-        <!-- Email -->
-        <p>
+        <!-- Email: required -->
+        <p class="form-group">
           <label for="email">Email<span aria-hidden="true">*</span></label><br>
           <input
             type="email"
@@ -209,32 +229,39 @@
           >
         </p>
 
-        <!-- City -->
-        <p>
+        <!-- City: 10 places in Lagos, required -->
+        <p class="form-group">
           <label for="city">City<span aria-hidden="true">*</span></label><br>
           <select id="city" name="city" required>
             <option value="" disabled selected>Choose city</option>
-            <option value="lagos">Lagos</option>
-            <option value="abuja">Abuja</option>
-            <option value="london">London</option>
-            <option value="new-york">New York</option>
+            <option value="ikeja">Ikeja</option>
+            <option value="lekki">Lekki</option>
+            <option value="victoria-island">Victoria Island</option>
+            <option value="ikoyi">Ikoyi</option>
+            <option value="yaba">Yaba</option>
+            <option value="surulere">Surulere</option>
+            <option value="gbagada">Gbagada</option>
+            <option value="ikorodu">Ikorodu</option>
+            <option value="ajah">Ajah</option>
+            <option value="festac">Festac Town</option>
           </select>
         </p>
 
-        <!-- Phone Number -->
-        <p>
+        <!-- Phone Number: max 11 characters, required -->
+        <p class="form-group">
           <label for="phone">Phone Number<span aria-hidden="true">*</span></label><br>
           <input
             type="tel"
             id="phone"
             name="phone"
             placeholder="Please enter a valid phone number."
+            maxlength="11"
             required
           >
         </p>
 
-        <!-- Message -->
-        <p>
+        <!-- Message: max 100 characters, required -->
+        <p class="form-group">
           <label for="message">Message<span aria-hidden="true">*</span></label><br>
           <textarea
             id="message"
@@ -249,10 +276,10 @@
           <small id="message-hint">100 characters</small>
         </p>
 
-        <!-- Contact Preference (Radio Buttons) -->
-        <fieldset>
+        <!-- Contact Preference (Radio Buttons): required -->
+        <fieldset class="form-fieldset">
           <legend>How should we contact you?</legend>
-          <input type="radio" id="contact-phone" name="contact_method" value="phone">
+          <input type="radio" id="contact-phone" name="contact_method" value="phone" required>
           <label for="contact-phone">Phone</label>
 
           <input type="radio" id="contact-email" name="contact_method" value="email">
@@ -262,10 +289,10 @@
           <label for="contact-both">Both</label>
         </fieldset>
 
-        <!-- Referral Source (Checkboxes) -->
-        <fieldset>
+        <!-- Referral Source (Checkboxes): required -->
+        <fieldset class="form-fieldset">
           <legend>How did you hear about us?</legend>
-          <input type="checkbox" id="source-friend" name="referral_source" value="friend" checked>
+          <input type="checkbox" id="source-friend" name="referral_source" value="friend" required>
           <label for="source-friend">Friend</label>
 
           <input type="checkbox" id="source-ts-academy" name="referral_source" value="ts_academy">
@@ -276,34 +303,36 @@
         </fieldset>
 
         <!-- Submit Button -->
-        <p>
+        <p class="form-actions">
           <button type="submit">Submit</button>
         </p>
       </form>
     </section>
   </main>
 
+  <hr>
+
   <!-- Footer -->
-  <footer>
-    <nav aria-labelledby="footer-about-heading">
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-labelledby="footer-about-heading">
       <h2 id="footer-about-heading">About</h2>
       <ul>
-        <li><a href="#facts-heading">Planetary Facts</a></li>
-        <li><a href="#visualizing-heading">Gallery</a></li>
-        <li><a href="#world-records">World Records</a></li>
-        <li><a href="#guides">Guides</a></li>
+        <li><a href="#">Planetary Facts</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">World Records</a></li>
+        <li><a href="#">Guides</a></li>
       </ul>
     </nav>
 
     <hr>
 
-    <p>
+    <p class="footer-credit">
       &copy;2026 Emmie Aderemi &nbsp; Design by Emmie_Automate &nbsp; All rights reserved
     </p>
 
-    <nav aria-label="Legal">
-      <a href="#privacy-policy">Privacy &amp; Policy</a>
-      <a href="#terms-and-condition">Terms &amp; Condition</a>
+    <nav class="legal-nav" aria-label="Legal">
+      <a href="#">Privacy &amp; Policy</a>
+      <a href="#">Terms &amp; Condition</a>
     </nav>
   </footer>
 </body>
